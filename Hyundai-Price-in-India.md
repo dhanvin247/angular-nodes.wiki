@@ -8,7 +8,7 @@ Hyundai has two manufacturing plants in India located at Sriperumbudur in Tamil 
 
 Hyundai Models in India:
 [Check Hyundai Verna price in Carzprice.com](https://carzprice.com/hyundai/hyundai-verna-price-in-bangalore/verna-1.6-vtvt-e)
-[Get Best Offers on Hyundai Creta](https://carzprice.com/hyundai/hyundai-creta-price-in-new-delhi/creta-1.6-e-petrol)
-[Deals on Hyundai I20](https://carzprice.com/hyundai/hyundai-i20-active-price-in-mumbai/i20-active-1.2-base)
+[Get Best Offers on Hyundai Creta @ Carzprice.com](https://carzprice.com/hyundai/hyundai-creta-price-in-new-delhi/creta-1.6-e-petrol)
+[Deals on Hyundai I20 on Carzprice.com](https://carzprice.com/hyundai/hyundai-i20-active-price-in-mumbai/i20-active-1.2-base)
 [Hyundai Grand I10](https://carzprice.com/hyundai/hyundai-grand-i10-price-in-hyderabad/grand-i10-1.2-era-petrol)
 [Hyundai Santafe Price in Chennai](https://carzprice.com/hyundai/hyundai-santa-fe-price-in-chennai/santa-fe-2wd)
